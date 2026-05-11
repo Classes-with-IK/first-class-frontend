@@ -180,7 +180,7 @@ const Footer = () => {
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="px-8 py-4 bg-orange-500 hover:bg-orange-600 text-white font-medium transition-colors rounded-lg disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+                  className="px-8 py-4 bg-green-500 hover:bg-emerald-600 text-white font-medium transition-colors rounded-lg disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
                 >
                   {isLoading ? (
                     <>
